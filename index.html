@@ -2813,6 +2813,27 @@
       font-feature-settings: "tnum";
     }
 
+    .hours-holiday {
+      margin: 0 0 22px;
+      padding: 14px 18px 6px;
+      background: rgba(183, 89, 58, .08);
+      border: 1px solid rgba(183, 89, 58, .32);
+      border-radius: 12px;
+    }
+
+    .hours-holiday__title {
+      display: block;
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 17px;
+      color: var(--clay);
+    }
+
+    .hours-holiday .hours-row:last-child {
+      border-bottom: 0;
+    }
+
     .hours-row .hours-sub {
       display: block;
       margin-top: 2px;
@@ -4934,21 +4955,24 @@
       <div class="container">
         <div class="hero__inner">
           <div class="hero__copy">
-            <div class="hero__notice" id="heroNotice">
+            <div class="hero__notice" id="heroNotice" data-until="2027-01-12">
               <svg class="hero__notice-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                <circle cx="12" cy="10" r="3" />
+                <rect x="3" y="5" width="18" height="16" rx="2" />
+                <path d="M16 3v4M8 3v4M3 10h18" />
               </svg>
               <div class="hero__notice-text">
-                <strong data-i18n="hero.notice.title">Ora ci trovi al coperto, alla Morettina</strong>
+                <strong data-i18n="hero.notice.title">Chiusi per le feste</strong>
                 <ul class="hero__notice-places">
-                  <li><span><b data-i18n="hero.notice.p1">Ristorante &amp; pizzeria</b>
-                      <span data-i18n="hero.notice.p1sub">Via alla Morettina 10 · pranzo e cena</span></span></li>
+                  <li><span><b data-i18n="hero.notice.p1">24 dicembre – 6 gennaio</b>
+                      <span data-i18n="hero.notice.p1sub">ristorante chiuso (compreso il 6 gennaio)</span></span></li>
+                  <li><span><b data-i18n="hero.notice.p2">Dal 7 gennaio</b>
+                      <span data-i18n="hero.notice.p2sub">riapriamo con il solo servizio bar</span></span></li>
+                  <li><span><b data-i18n="hero.notice.p3">Dal 12 gennaio</b>
+                      <span data-i18n="hero.notice.p3sub">torna anche la cucina</span></span></li>
                 </ul>
                 <div class="hero__notice-links">
-                  <a href="#informazioni" data-i18n="hero.notice.hours">Orari e sedi</a>
-                  <a href="novita.html" class="is-primary" data-i18n="hero.notice.news">Tutte le novità</a>
+                  <a href="#informazioni" data-i18n="hero.notice.hours">Orari</a>
                 </div>
               </div>
             </div>
@@ -5803,7 +5827,7 @@
               Le ultime novità, le grigliate nel weekend e gli spazi riservabili per occasioni speciali.
             </p>
             <div class="eventi__meta">
-              <span data-i18n="eventi.meta.count">4 novità</span>
+              <span data-i18n="eventi.meta.count">3 novità</span>
               <span>Locarno · TI</span>
             </div>
           </div>
@@ -5896,53 +5920,6 @@
                 e pizzeria ti aspettano al coperto alla Morettina, in Via alla Morettina 10, a pranzo e a cena.</p>
               <div class="evento__cta">
                 <span data-i18n="eventi.e0.cta">Tutte le novità</span>
-                <span class="arrow" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M5 12h14M13 6l6 6-6 6" />
-                  </svg>
-                </span>
-              </div>
-            </div>
-          </a>
-
-          <a class="evento evento--news evento--soon reveal" href="https://www.instagram.com/ventitre_tennis/" target="_blank"
-            rel="noopener">
-            <div class="evento__photo">
-              <picture>
-                <source type="image/webp"
-                  srcset="Immagini/pizza-delivery-scatole-opt-640w.webp 640w, Immagini/pizza-delivery-scatole-opt-1280w.webp 1280w"
-                  sizes="(max-width: 640px) 100vw, 50vw" />
-                <img src="Immagini/pizza-delivery-scatole-opt-1280w.jpg"
-                  srcset="Immagini/pizza-delivery-scatole-opt-640w.jpg 640w, Immagini/pizza-delivery-scatole-opt-1280w.jpg 1280w"
-                  sizes="(max-width: 640px) 100vw, 50vw" alt="Cartoni per pizza da asporto impilati"
-                  loading="lazy" decoding="async" />
-              </picture>
-              <div class="evento__labels">
-                <span class="evento__tag" data-i18n="eventi.e1.tag">Novità</span>
-                <span class="evento__soon" data-i18n="eventi.e1.soon">Prossimamente</span>
-              </div>
-              <div class="evento__stamp">
-                <span class="d"><svg class="stamp-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M3 10.5 12 3l9 7.5" />
-                    <path d="M5 9.5V20h14V9.5" />
-                    <path d="M10 20v-6h4v6" />
-                  </svg></span>
-                <span class="m" data-i18n="eventi.e1.m">Presto</span>
-              </div>
-            </div>
-            <div class="evento__body">
-              <h3 class="evento__title" data-i18n-html="eventi.e1.title">Pizza delivery,<br><em>in arrivo
-                  prossimamente.</em></h3>
-              <p class="evento__griglia-next"><span class="ev-next-dot" aria-hidden="true"></span><span
-                  class="ev-next-text"><span class="ev-next-label" data-i18n="eventi.e1.nextLabel">Partenza</span><span
-                    class="ev-next-val" data-i18n="eventi.e1.nextVal">Data in arrivo, restate sintonizzati</span></span></p>
-              <p class="evento__text" data-i18n="eventi.e1.text">Stiamo preparando una novità: la nostra pizza
-                consegnata direttamente a casa tua. Il servizio non è ancora attivo, la data di partenza la
-                annunceremo qui e su Instagram.</p>
-              <div class="evento__cta">
-                <span data-i18n="eventi.e1.cta">Seguici su Instagram</span>
                 <span class="arrow" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2"
                     stroke-linecap="round" stroke-linejoin="round">
@@ -6073,6 +6050,14 @@
 
           <div class="info-card reveal">
             <h3 data-i18n="info.hours.title">Orari di apertura</h3>
+            <div class="hours-holiday" data-until="2027-01-12">
+              <strong class="hours-holiday__title" data-i18n="info.hol.title">Orari delle feste</strong>
+              <div class="hours-table">
+                <div class="hours-row"><b data-i18n="info.hol.d1">24 dic – 6 gen</b><span class="closed" data-i18n="info.hol.s1">Chiuso</span></div>
+                <div class="hours-row"><b data-i18n="info.hol.d2">7 – 11 gen</b><span data-i18n="info.hol.s2">Solo servizio bar</span></div>
+                <div class="hours-row"><b data-i18n="info.hol.d3">Dal 12 gen</b><span data-i18n="info.hol.s3">Bar e cucina, orari regolari</span></div>
+              </div>
+            </div>
             <div class="place">
               <div class="place__head">
                 <div class="place__id">
@@ -6121,6 +6106,10 @@
           <div class="reserve__notice" id="reserveNotice" data-i18n-html="reserve.notice">
             <strong>Ora siamo al coperto alla Morettina</strong> (Via alla Morettina 10): pranzo e cena
             da martedì a sabato. La stagione all'esterno al Tennis Club si è conclusa.
+          </div>
+          <div class="reserve__notice" id="reserveHoliday" data-until="2027-01-12" data-i18n-html="reserve.holiday">
+            <strong>Chiusi per le feste dal 24 dicembre al 6 gennaio compreso.</strong> Dal 7 gennaio riapriamo
+            con il solo servizio bar; la cucina torna dal 12 gennaio: da quel giorno puoi di nuovo prenotare un tavolo.
           </div>
         </div>
 
@@ -6607,6 +6596,7 @@
         return '';
       }
       var CHINOISE_FROM = '2026-11-03';
+      var HOLIDAY_FROM = '2026-12-24', KITCHEN_BACK = '2027-01-12';
       function isChinoise() {
         var r = f.querySelector('input[name="tipo"]:checked');
         return !!r && r.value === 'chinoise';
@@ -6614,6 +6604,8 @@
       function isSelectable(iso) {
         if (iso < minDate()) return false;
         if (isChinoise() && iso < CHINOISE_FROM) return false;
+        // Feste: chiuso 24.12–6.1, poi solo bar fino all'11.1 (cucina dal 12.1)
+        if (iso >= HOLIDAY_FROM && iso < KITCHEN_BACK) return false;
         var day = new Date(iso + 'T12:00:00').getDay();
         if (day === 0 || day === 1) return false; // domenica chiuso, lunedì cucina chiusa
         return true;
@@ -6855,11 +6847,14 @@
           'hero.photoTag': 'Foto · Sommerterrasse',
           'hero.strip.allHours': 'Alle Öffnungszeiten',
           'hero.strip.seasonLabel': 'Wintersaison · ab 5. Oktober',
-          'hero.notice.title': 'Jetzt finden Sie uns drinnen, an der Morettina',
-          'hero.notice.p1': 'Restaurant & Pizzeria',
-          'hero.notice.p1sub': 'Via alla Morettina 10 · Mittag- und Abendessen',
-          'hero.notice.hours': 'Zeiten & Standorte',
-          'hero.notice.news': 'Alle Neuigkeiten',
+          'hero.notice.title': 'Über die Feiertage geschlossen',
+          'hero.notice.p1': '24. Dezember – 6. Januar',
+          'hero.notice.p1sub': 'Restaurant geschlossen (6. Januar inbegriffen)',
+          'hero.notice.p2': 'Ab 7. Januar',
+          'hero.notice.p2sub': 'wieder geöffnet, nur Barbetrieb',
+          'hero.notice.p3': 'Ab 12. Januar',
+          'hero.notice.p3sub': 'auch die Küche ist wieder da',
+          'hero.notice.hours': 'Öffnungszeiten',
           'hero.strip.bookLabel': 'Online reservieren',
           'hero.strip.bookText': 'Antwort via WhatsApp',
           /* about/filosofia */
@@ -7045,7 +7040,7 @@
           'eventi.eyebrow': 'News & Events',
           'eventi.title': 'Was im Ristorante <span class="num">23</span> <em>läuft</em><span class="dot">.</span>',
           'eventi.lead': 'Die neuesten News, Grillabende am Wochenende und reservierbare Räume für besondere Anlässe.',
-          'eventi.meta.count': '4 Neuheiten',
+          'eventi.meta.count': '3 Neuheiten',
           'eventi.e5.title': 'Fondue Chinoise à discrétion,<br><em>ab Dienstag, 3. November.</em>',
           'eventi.e5.text': 'Rind und/oder Hirsch, am Tisch in heisser Brühe gegart, so viel Sie mögen, mit Beilagen und Saucen. An der Morettina.',
           'eventi.e5.f1': 'Pro Person', 'eventi.e5.f3': 'Personen', 'eventi.e5.f3v': 'Ab zwei', 'eventi.e5.f4': 'Reservierung', 'eventi.e5.f4v': 'Erforderlich',
@@ -7063,13 +7058,6 @@
           'eventi.e0.text': 'Ab dem 5. Oktober erwarten Sie Restaurant und Pizzeria drinnen an der Morettina, Via alla Morettina 10, mittags und abends.',
           'eventi.e0.cta': 'Alle Neuigkeiten',
           'eventi.e1.tag': 'Neu',
-          'eventi.e1.soon': 'Demnächst',
-          'eventi.e1.m': 'Bald',
-          'eventi.e1.title': 'Pizza-Lieferdienst,<br><em>demnächst bei Ihnen.</em>',
-          'eventi.e1.nextLabel': 'Start',
-          'eventi.e1.nextVal': 'Datum folgt, bleiben Sie dran',
-          'eventi.e1.text': 'Wir bereiten eine Neuheit vor: unsere Pizza, direkt zu Ihnen nach Hause geliefert. Der Dienst ist noch nicht aktiv, den Starttermin geben wir hier und auf Instagram bekannt.',
-          'eventi.e1.cta': 'Folgen Sie uns auf Instagram',
           'eventi.e2.tag': 'Auf der Terrasse',
           'eventi.e2.m': 'Grill',
           'eventi.e2.next': 'Nächster Grillabend',
@@ -7088,6 +7076,10 @@
           'info.map.tag': 'Wintersaison · ab 5. Oktober',
           'info.map.cta': 'In Google Maps öffnen',
           'info.hours.title': 'Öffnungszeiten',
+          'info.hol.title': 'Öffnungszeiten über die Feiertage',
+          'info.hol.d1': '24. Dez. – 6. Jan.', 'info.hol.s1': 'Geschlossen',
+          'info.hol.d2': '7. – 11. Jan.', 'info.hol.s2': 'Nur Barbetrieb',
+          'info.hol.d3': 'Ab 12. Jan.', 'info.hol.s3': 'Bar und Küche, reguläre Zeiten',
           'info.day.mon': 'Montag',
           'info.day.monNote': 'nur Cafeteria · Küche geschlossen',
           'info.day.tue': 'Dienstag',
@@ -7104,6 +7096,7 @@
           'reserve.eyebrow': 'Reservierungen',
           'reserve.title': 'Ein Tisch im <em>Ristorante 23</em>.',
           'reserve.lead': 'Füllen Sie das Formular aus und wir melden uns zur Bestätigung. Oder rufen Sie uns einfach an.',
+          'reserve.holiday': '<strong>Über die Feiertage vom 24. Dezember bis und mit 6. Januar geschlossen.</strong> Ab 7. Januar sind wir wieder da, nur mit Barbetrieb; die Küche ist ab 12. Januar zurück: ab dann können Sie wieder einen Tisch reservieren.',
           'reserve.notice': '<strong>Jetzt sind wir drinnen an der Morettina</strong> (Via alla Morettina 10): Mittag- und Abendessen von Dienstag bis Samstag. Die Saison draussen im Tennis Club ist zu Ende.',
           'form.name': 'Vor- und Nachname',
           'form.name.ph': 'Max Muster',
@@ -7170,11 +7163,14 @@
           'hero.photoTag': 'Photo · Summer terrace',
           'hero.strip.allHours': 'All opening hours',
           'hero.strip.seasonLabel': 'Winter season · from 5 October',
-          'hero.notice.title': 'You\'ll now find us indoors, at the Morettina',
-          'hero.notice.p1': 'Restaurant & pizzeria',
-          'hero.notice.p1sub': 'Via alla Morettina 10 · lunch and dinner',
-          'hero.notice.hours': 'Hours & locations',
-          'hero.notice.news': 'All the news',
+          'hero.notice.title': 'Closed for the holidays',
+          'hero.notice.p1': '24 December – 6 January',
+          'hero.notice.p1sub': 'restaurant closed (6 January included)',
+          'hero.notice.p2': 'From 7 January',
+          'hero.notice.p2sub': 'we reopen with bar service only',
+          'hero.notice.p3': 'From 12 January',
+          'hero.notice.p3sub': 'the kitchen is back too',
+          'hero.notice.hours': 'Opening hours',
           'hero.strip.bookLabel': 'Book online',
           'hero.strip.bookText': 'Reply via WhatsApp',
           /* about/filosofia */
@@ -7361,7 +7357,7 @@
           'eventi.eyebrow': 'News & events',
           'eventi.title': 'What\'s <em>on</em> at Ristorante <span class="num">23</span><span class="dot">.</span>',
           'eventi.lead': 'The latest news, weekend grill nights and bookable spaces for special occasions.',
-          'eventi.meta.count': '4 new',
+          'eventi.meta.count': '3 new',
           'eventi.e5.title': 'All-you-can-eat fondue chinoise,<br><em>from Tuesday 3 November.</em>',
           'eventi.e5.text': 'Beef and/or venison, cooked at the table in hot broth, as much as you like, with side dishes and sauces. At the Morettina.',
           'eventi.e5.f1': 'Per person', 'eventi.e5.f3': 'Guests', 'eventi.e5.f3v': 'Minimum two', 'eventi.e5.f4': 'Booking', 'eventi.e5.f4v': 'Required',
@@ -7379,13 +7375,6 @@
           'eventi.e0.text': 'From 5 October the restaurant and pizzeria welcome you indoors at the Morettina, Via alla Morettina 10, for lunch and dinner.',
           'eventi.e0.cta': 'All the news',
           'eventi.e1.tag': 'New',
-          'eventi.e1.soon': 'Coming soon',
-          'eventi.e1.m': 'Soon',
-          'eventi.e1.title': 'Pizza delivery,<br><em>coming soon.</em>',
-          'eventi.e1.nextLabel': 'Launch',
-          'eventi.e1.nextVal': 'Date to be announced, stay tuned',
-          'eventi.e1.text': 'We\'re preparing something new: our pizza delivered straight to your home. The service isn\'t live yet, we\'ll announce the start date here and on Instagram.',
-          'eventi.e1.cta': 'Follow us on Instagram',
           'eventi.e2.tag': 'On the terrace',
           'eventi.e2.m': 'Grill',
           'eventi.e2.next': 'Next grill night',
@@ -7404,6 +7393,10 @@
           'info.map.tag': 'Winter season · from 5 October',
           'info.map.cta': 'Open in Google Maps',
           'info.hours.title': 'Opening hours',
+          'info.hol.title': 'Holiday opening hours',
+          'info.hol.d1': '24 Dec – 6 Jan', 'info.hol.s1': 'Closed',
+          'info.hol.d2': '7 – 11 Jan', 'info.hol.s2': 'Bar service only',
+          'info.hol.d3': 'From 12 Jan', 'info.hol.s3': 'Bar and kitchen, regular hours',
           'info.day.mon': 'Monday',
           'info.day.monNote': 'café only · kitchen closed',
           'info.day.tue': 'Tuesday',
@@ -7420,6 +7413,7 @@
           'reserve.eyebrow': 'Reservations',
           'reserve.title': 'A table at <em>Ristorante 23</em>.',
           'reserve.lead': 'Fill in the form and we\'ll get back to you to confirm. Or just give us a call.',
+          'reserve.holiday': '<strong>Closed for the holidays from 24 December to 6 January inclusive.</strong> From 7 January we reopen with bar service only; the kitchen is back from 12 January, when table bookings open again.',
           'reserve.notice': '<strong>We\'re now indoors at the Morettina</strong> (Via alla Morettina 10): lunch and dinner Tuesday to Saturday. The outdoor season at the Tennis Club has come to an end.',
           'form.name': 'First and last name',
           'form.name.ph': 'John Smith',
@@ -7695,11 +7689,14 @@
           6: [[510, 840], [1020, 1350]]
         };
         var TXT = {
-          it: { openNow: 'Aperto ora', today: 'Oggi', closedNow: 'Chiuso ora', closedToday: 'Chiuso oggi', cafe: 'solo caffetteria',
+          it: { holiday: 'Chiuso per le feste', holidayBack: 'Riapre il 7 gennaio', bar: 'solo bar',
+            openNow: 'Aperto ora', today: 'Oggi', closedNow: 'Chiuso ora', closedToday: 'Chiuso oggi', cafe: 'solo caffetteria',
             at: 'Riapre alle {t}', tomorrow: 'Riapre domani alle {t}', day: 'Riapre {d} alle {t}' },
-          de: { openNow: 'Jetzt geöffnet', today: 'Heute', closedNow: 'Jetzt geschlossen', closedToday: 'Heute geschlossen', cafe: 'nur Caffetteria',
+          de: { holiday: 'Über die Feiertage geschlossen', holidayBack: 'Wieder geöffnet ab 7. Januar', bar: 'nur Bar',
+            openNow: 'Jetzt geöffnet', today: 'Heute', closedNow: 'Jetzt geschlossen', closedToday: 'Heute geschlossen', cafe: 'nur Caffetteria',
             at: 'Öffnet wieder um {t}', tomorrow: 'Öffnet morgen um {t}', day: 'Öffnet {d} um {t}' },
-          en: { openNow: 'Open now', today: 'Today', closedNow: 'Closed now', closedToday: 'Closed today', cafe: 'café only',
+          en: { holiday: 'Closed for the holidays', holidayBack: 'Reopens on 7 January', bar: 'bar only',
+            openNow: 'Open now', today: 'Today', closedNow: 'Closed now', closedToday: 'Closed today', cafe: 'café only',
             at: 'Reopens at {t}', tomorrow: 'Reopens tomorrow at {t}', day: 'Reopens {d} at {t}' }
         };
         var DAYS = {
@@ -7713,18 +7710,28 @@
           new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Zurich', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
             .formatToParts(new Date()).forEach(function (p) { parts[p.type] = p.value; });
           var wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(parts.weekday);
-          return { day: wd, min: (+parts.hour) * 60 + (+parts.minute) };
+          var ymd = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date());
+          return { day: wd, min: (+parts.hour) * 60 + (+parts.minute), ymd: ymd };
         }
         function render() {
           var lang = window.__t23Lang || 'it';
           var t = TXT[lang] || TXT.it, days = DAYS[lang] || DAYS.it;
           var n = nowInLocarno(), slots = HOURS[n.day];
+          dot.classList.remove('is-closed', 'is-later');
+          // Feste: chiuso dal 24.12 al 6.1 compreso
+          if (n.ymd >= '2026-12-24' && n.ymd <= '2027-01-06') {
+            label.textContent = t.holiday;
+            times.textContent = t.holidayBack;
+            dot.classList.add('is-closed');
+            return;
+          }
           var openSlot = null, nextSlot = null;
           slots.forEach(function (s) {
             if (n.min >= s[0] && n.min < s[1]) openSlot = s;
             else if (!nextSlot && n.min < s[0]) nextSlot = s;
           });
-          var cafe = n.day === 1 ? ' · ' + t.cafe : '';
+          var cafe = (n.ymd >= '2027-01-07' && n.ymd <= '2027-01-11') ? ' · ' + t.bar
+            : n.day === 1 ? ' · ' + t.cafe : '';
           var todayTimes = slots.map(function (s) { return fmt(s[0]) + '–' + fmt(s[1]); }).join(' · ');
           dot.classList.remove('is-closed', 'is-later');
           if (openSlot) {
@@ -7753,11 +7760,10 @@
         new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
       })();
 
-      // Avviso invernale in alto: sparisce dal 1° novembre
-      (function () {
-        var hero = document.getElementById('heroNotice');
-        if (hero && new Date() >= new Date('2026-11-01T00:00:00+01:00')) hero.style.display = 'none';
-      })();
+      // Avvisi a tempo (es. chiusura feste): spariscono dalla data in data-until
+      document.querySelectorAll('[data-until]').forEach(function (el) {
+        if (new Date() >= new Date(el.getAttribute('data-until') + 'T00:00:00+01:00')) el.style.display = 'none';
+      });
 
       document.querySelectorAll('.mobile-drawer__lang button, .lang-picker__menu button').forEach(function (btn) {
         btn.addEventListener('click', function () {

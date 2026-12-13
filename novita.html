@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#FAF6EC" />
   <title>Novità · Ristorante 23</title>
   <meta name="description"
-    content="Le novità del Ristorante 23 di Locarno: ristorante e pizzeria al coperto alla Morettina, prenotazioni e pizza delivery in arrivo, carta Sapori d'autunno con selvaggina per un periodo limitato." />
+    content="Le novità del Ristorante 23 di Locarno: ristorante e pizzeria al coperto alla Morettina, prenotazioni, chiusura per le feste dal 24 dicembre al 6 gennaio, carta Sapori d'autunno con selvaggina per un periodo limitato." />
   <link rel="canonical" href="https://ristorante23.ch/novita.html" />
   <link rel="icon" type="image/png" sizes="32x32" href="Logo/favicon-32.png" />
   <link rel="stylesheet" href="fonts.css" />
@@ -616,7 +616,7 @@
           <div><b data-i18n="f1.b">5 ottobre</b><span data-i18n="f1.s">inizio della stagione al coperto, alla Morettina</span></div>
           <div><b data-i18n="f2.b">Mar – Sab</b><span data-i18n="f2.s">pranzo e cena alla Morettina</span></div>
           <div><b data-i18n="f3.b">Selvaggina</b><span data-i18n="f3.s">la carta Sapori d'autunno, per un periodo limitato</span></div>
-          <div><b data-i18n="f4.b">Presto</b><span data-i18n="f4.s">la pizza consegnata a casa</span></div>
+          <div><b data-i18n="f4.b">24.12 – 6.1</b><span data-i18n="f4.s">chiusi per le feste; dal 7 gennaio bar, dal 12 anche cucina</span></div>
         </div>
       </div>
     </section>
@@ -745,27 +745,25 @@
             </div>
           </article>
 
-          <!-- 3 · Pizza delivery -->
-          <article class="nv-card nv-card--soon">
-            <picture class="nv-photo">
-              <source type="image/webp"
-                srcset="Immagini/pizza-delivery-scatole-opt-640w.webp 640w, Immagini/pizza-delivery-scatole-opt-1280w.webp 1280w"
-                sizes="(max-width: 800px) 100vw, 500px" />
-              <img src="Immagini/pizza-delivery-scatole-opt-640w.jpg"
-                srcset="Immagini/pizza-delivery-scatole-opt-640w.jpg 640w, Immagini/pizza-delivery-scatole-opt-1280w.jpg 1280w"
-                sizes="(max-width: 800px) 100vw, 500px" alt="Cartoni per pizza da asporto impilati" loading="lazy"
-                decoding="async" />
-            </picture>
-            <div class="nv-card__body">
-              <span class="nv-tag" data-i18n="d2.tag">Prossimamente</span>
-              <h2 data-i18n="d2.title">Pizza delivery, in arrivo</h2>
-              <p class="nv-text" data-i18n="d2.text">La nostra pizza consegnata direttamente a casa
-                tua. Il servizio non è ancora attivo: la data di partenza la annunceremo qui e su Instagram.</p>
-              <div class="nv-links">
-                <a class="nv-btn" href="https://www.instagram.com/ventitre_tennis/" target="_blank" rel="noopener"
-                  data-i18n="d2.cta">Seguici su Instagram</a>
+          <!-- 3 · Chiusura per le feste -->
+          <article class="nv-card" data-until="2027-01-12">
+            <div class="nv-card__head">
+              <span class="nv-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="16" rx="2" />
+                  <path d="M16 3v4M8 3v4M3 10h18" />
+                </svg></span>
+              <div>
+                <span class="nv-tag" data-i18n="h.tag">Feste di fine anno</span>
+                <h2 data-i18n="h.title">Chiusi per le feste</h2>
               </div>
             </div>
+            <div class="nv-hours">
+              <div><b data-i18n="h.d1">24.12 – 6.1</b><span class="closed" data-i18n="h.s1">Chiuso (6 gennaio compreso)</span></div>
+              <div><b data-i18n="h.d2">Dal 7 gennaio</b><span data-i18n="h.s2">Solo servizio bar</span></div>
+              <div><b data-i18n="h.d3">Dal 12 gennaio</b><span data-i18n="h.s3">Anche cucina, a pranzo e a cena</span></div>
+            </div>
+            <p class="nv-text" data-i18n="h.text">Grazie a tutti per questo anno insieme: buone feste e a presto alla Morettina!</p>
           </article>
 
         </div>
@@ -787,6 +785,9 @@
   </footer>
 
   <script>
+    document.querySelectorAll('[data-until]').forEach(function (el) {
+      if (new Date() >= new Date(el.getAttribute('data-until') + 'T00:00:00+01:00')) el.style.display = 'none';
+    });
     (function () {
       var STORAGE_KEY = 'tennis23.lang';
       var T = {
@@ -799,7 +800,10 @@
           'f1.b': '5 ottobre', 'f1.s': 'inizio della stagione al coperto, alla Morettina',
           'f2.b': 'Mar – Sab', 'f2.s': 'pranzo e cena alla Morettina',
           'f3.b': 'Selvaggina', 'f3.s': "la carta Sapori d'autunno, per un periodo limitato",
-          'f4.b': 'Presto', 'f4.s': 'la pizza consegnata a casa',
+          'h.tag': 'Feste di fine anno', 'h.title': 'Chiusi per le feste',
+          'h.d1': '24.12 – 6.1', 'h.s1': 'Chiuso (6 gennaio compreso)', 'h.d2': 'Dal 7 gennaio', 'h.s2': 'Solo servizio bar', 'h.d3': 'Dal 12 gennaio', 'h.s3': 'Anche cucina, a pranzo e a cena',
+          'h.text': 'Grazie a tutti per questo anno insieme: buone feste e a presto alla Morettina!',
+          'f4.b': '24.12 – 6.1', 'f4.s': 'chiusi per le feste; dal 7 gennaio bar, dal 12 anche cucina',
           'c.tag': "Da martedì 3 novembre",
           'c.title': "Chinoise a volontà",
           'c.text': "Manzo e/o cervo da cuocere al tavolo nel brodo caldo, a volontà, con contorni e salse. Alla Morettina.",
@@ -820,10 +824,6 @@
           'r.l2': 'Morettina: <strong>pranzo e cena</strong>, da martedì a sabato',
           'r.l4': 'La richiesta parte su <strong>WhatsApp</strong>; per gruppi e occasioni speciali chiamaci',
           'r.book': 'Prenota un tavolo',
-          'd2.tag': 'Prossimamente',
-          'd2.title': 'Pizza delivery, in arrivo',
-          'd2.text': 'La nostra pizza consegnata direttamente a casa tua. Il servizio non è ancora attivo: la data di partenza la annunceremo qui e su Instagram.',
-          'd2.cta': 'Seguici su Instagram',
           contact: 'Domande? Chiamaci al <a href="tel:+41917511116">091 751 11 16</a> o scrivi a <a href="mailto:venti_tre@outlook.com">venti_tre@outlook.com</a>.',
           map: 'Mappa', menu: 'Vedi il menu', closed: 'Chiuso',
           'd.mon': 'Lunedì', 'd.monNote': 'solo caffetteria · cucina chiusa', 'd.tueFri': 'Martedì – Venerdì', 'd.sat': 'Sabato', 'd.sun': 'Domenica',
@@ -852,7 +852,10 @@
           'f1.b': '5. Oktober', 'f1.s': 'Beginn der Saison drinnen, an der Morettina',
           'f2.b': 'Di – Sa', 'f2.s': 'Mittag- und Abendessen an der Morettina',
           'f3.b': 'Wild', 'f3.s': "die Wildkarte Sapori d'autunno, für kurze Zeit",
-          'f4.b': 'Bald', 'f4.s': 'Pizza nach Hause geliefert',
+          'h.tag': 'Feiertage zum Jahresende', 'h.title': 'Über die Feiertage geschlossen',
+          'h.d1': '24.12. – 6.1.', 'h.s1': 'Geschlossen (6. Januar inbegriffen)', 'h.d2': 'Ab 7. Januar', 'h.s2': 'Nur Barbetrieb', 'h.d3': 'Ab 12. Januar', 'h.s3': 'Auch Küche, mittags und abends',
+          'h.text': 'Danke an alle für dieses gemeinsame Jahr: frohe Festtage und bis bald an der Morettina!',
+          'f4.b': '24.12. – 6.1.', 'f4.s': 'über die Feiertage geschlossen; ab 7. Januar Bar, ab 12. auch Küche',
           'c.tag': "Ab Dienstag, 3. November",
           'c.title': "Fondue Chinoise à discrétion",
           'c.text': "Rind und/oder Hirsch, am Tisch in heisser Brühe gegart, so viel Sie mögen, mit Beilagen und Saucen. An der Morettina.",
@@ -873,10 +876,6 @@
           'r.l2': 'Morettina: <strong>Mittag- und Abendessen</strong>, Dienstag bis Samstag',
           'r.l4': 'Die Anfrage geht per <strong>WhatsApp</strong>; für Gruppen und besondere Anlässe rufen Sie uns an',
           'r.book': 'Tisch reservieren',
-          'd2.tag': 'Demnächst',
-          'd2.title': 'Pizza-Lieferservice, bald da',
-          'd2.text': 'Unsere Pizza direkt zu Ihnen nach Hause. Der Service ist noch nicht aktiv: den Starttermin geben wir hier und auf Instagram bekannt.',
-          'd2.cta': 'Folgen Sie uns auf Instagram',
           contact: 'Fragen? Rufen Sie uns an unter <a href="tel:+41917511116">091 751 11 16</a> oder schreiben Sie an <a href="mailto:venti_tre@outlook.com">venti_tre@outlook.com</a>.',
           map: 'Karte', menu: 'Zur Speisekarte', closed: 'Geschlossen',
           'd.mon': 'Montag', 'd.monNote': 'nur Cafeteria · Küche geschlossen', 'd.tueFri': 'Dienstag – Freitag', 'd.sat': 'Samstag', 'd.sun': 'Sonntag',
@@ -905,7 +904,10 @@
           'f1.b': '5 October', 'f1.s': 'start of the indoor season, at the Morettina',
           'f2.b': 'Tue – Sat', 'f2.s': 'lunch and dinner at the Morettina',
           'f3.b': 'Game', 'f3.s': "the Sapori d'autunno game menu, for a limited time",
-          'f4.b': 'Soon', 'f4.s': 'pizza delivered to your door',
+          'h.tag': 'End-of-year holidays', 'h.title': 'Closed for the holidays',
+          'h.d1': '24.12 – 6.1', 'h.s1': 'Closed (6 January included)', 'h.d2': 'From 7 January', 'h.s2': 'Bar service only', 'h.d3': 'From 12 January', 'h.s3': 'Kitchen too, lunch and dinner',
+          'h.text': 'Thank you all for this year together: happy holidays and see you soon at the Morettina!',
+          'f4.b': '24.12 – 6.1', 'f4.s': 'closed for the holidays; bar from 7 January, kitchen from the 12th',
           'c.tag': "From Tuesday 3 November",
           'c.title': "All-you-can-eat fondue chinoise",
           'c.text': "Beef and/or venison, cooked at the table in hot broth, as much as you like, with side dishes and sauces. At the Morettina.",
@@ -926,10 +928,6 @@
           'r.l2': 'Morettina: <strong>lunch and dinner</strong>, Tuesday to Saturday',
           'r.l4': 'Your request is sent via <strong>WhatsApp</strong>; for groups and special occasions, give us a call',
           'r.book': 'Book a table',
-          'd2.tag': 'Coming soon',
-          'd2.title': 'Pizza delivery, on its way',
-          'd2.text': "Our pizza delivered straight to your door. The service isn't live yet: we'll announce the start date here and on Instagram.",
-          'd2.cta': 'Follow us on Instagram',
           contact: 'Questions? Call us on <a href="tel:+41917511116">091 751 11 16</a> or write to <a href="mailto:venti_tre@outlook.com">venti_tre@outlook.com</a>.',
           map: 'Map', menu: 'See the menu', closed: 'Closed',
           'd.mon': 'Monday', 'd.monNote': 'café only · kitchen closed', 'd.tueFri': 'Tuesday – Friday', 'd.sat': 'Saturday', 'd.sun': 'Sunday',
