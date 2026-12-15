@@ -4791,7 +4791,7 @@
     },
     "hasMap": "https://maps.google.com/?q=Via+alla+Morettina+10,+6600+Locarno",
     "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:30", "closes": "14:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "14:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "16:00", "closes": "21:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "16:00", "closes": "22:30" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "17:00", "closes": "22:30" }
@@ -4955,21 +4955,23 @@
       <div class="container">
         <div class="hero__inner">
           <div class="hero__copy">
-            <div class="hero__notice" id="heroNotice" data-until="2027-01-12">
+            <div class="hero__notice" id="heroNotice" data-until="2027-02-01">
               <svg class="hero__notice-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="5" width="18" height="16" rx="2" />
                 <path d="M16 3v4M8 3v4M3 10h18" />
               </svg>
               <div class="hero__notice-text">
-                <strong data-i18n="hero.notice.title">Chiusi per le feste</strong>
+                <strong data-i18n="hero.notice.title">Feste e gennaio</strong>
                 <ul class="hero__notice-places">
-                  <li><span><b data-i18n="hero.notice.p1">24 dicembre – 6 gennaio</b>
+                  <li data-until="2027-01-07"><span><b data-i18n="hero.notice.p1">24 dicembre – 6 gennaio</b>
                       <span data-i18n="hero.notice.p1sub">ristorante chiuso (compreso il 6 gennaio)</span></span></li>
-                  <li><span><b data-i18n="hero.notice.p2">Dal 7 gennaio</b>
-                      <span data-i18n="hero.notice.p2sub">riapriamo con il solo servizio bar</span></span></li>
-                  <li><span><b data-i18n="hero.notice.p3">Dal 12 gennaio</b>
-                      <span data-i18n="hero.notice.p3sub">torna anche la cucina</span></span></li>
+                  <li data-until="2027-01-12"><span><b data-i18n="hero.notice.p2">7 – 11 gennaio</b>
+                      <span data-i18n="hero.notice.p2sub">solo servizio bar</span></span></li>
+                  <li><span><b data-i18n="hero.notice.p3">Dal 12 gennaio, a pranzo</b>
+                      <span data-i18n="hero.notice.p3sub">cucina alla carta chiusa; menu a Fr 18 con antipasto, piatto principale e caffè</span></span></li>
+                  <li><span><b data-i18n="hero.notice.p4">Dal 12 gennaio, la sera</b>
+                      <span data-i18n="hero.notice.p4sub">solo pizzeria, tutte le pizze a Fr 13 (da martedì a domenica)</span></span></li>
                 </ul>
                 <div class="hero__notice-links">
                   <a href="#informazioni" data-i18n="hero.notice.hours">Orari</a>
@@ -5065,7 +5067,7 @@
             <div>
               <small class="today-head"><span class="today-label">Oggi</span><span class="today-more"
                   data-i18n="hero.strip.allHours">Tutti gli orari</span></small>
-              <strong class="today-times">08:30–14:00 · 16:00–22:30</strong>
+              <strong class="today-times">09:00–14:00 · 16:00–22:30</strong>
             </div>
           </a>
           <div class="strip-item">
@@ -5205,9 +5207,7 @@
         </div>
 
         <nav class="menu__nav" aria-label="Categorie del menu" role="tablist">
-          <a href="#menu-autunno" class="is-active menu__nav-special" role="tab" aria-selected="true"
-            data-i18n="menu.tab.autunno">Sapori d'autunno</a>
-          <a href="#menu-antipasti" role="tab" aria-selected="false" data-i18n="menu.tab.antipasti">Antipasti</a>
+          <a href="#menu-antipasti" class="is-active" role="tab" aria-selected="true" data-i18n="menu.tab.antipasti">Antipasti</a>
           <a href="#menu-primi" role="tab" aria-selected="false" data-i18n="menu.tab.primi">Primi</a>
           <a href="#menu-secondi" role="tab" aria-selected="false" data-i18n="menu.tab.secondi">Secondi</a>
           <a href="#menu-bambini" role="tab" aria-selected="false" data-i18n="menu.tab.bambini">Per i bambini</a>
@@ -5218,55 +5218,8 @@
 
         <div class="menu__grid">
 
-          <!-- SAPORI D'AUTUNNO · carta speciale a tempo limitato -->
-          <section class="menu__cat menu__cat--special is-active" role="tabpanel" id="menu-autunno">
-            <header class="menu__cat__head menu__special__head">
-              <span class="menu__special__badge" data-i18n="menu.aut.badge">Per un periodo limitato</span>
-              <h3 class="menu__special__title">Sapori d'autunno</h3>
-              <p class="menu__special__sub" data-i18n="menu.aut.sub">La nostra proposta di selvaggina</p>
-            </header>
-            <article class="menu-row">
-              <div>
-                <p class="menu-row__name" data-i18n="aut.1.n">Carpaccio di cervo</p>
-                <p class="menu-row__desc" data-i18n="aut.1.d">Con fichi e caprino marinato</p>
-              </div>
-              <span class="menu-row__price">Fr&nbsp;24.50</span>
-            </article>
-            <article class="menu-row">
-              <div>
-                <p class="menu-row__name" data-i18n="aut.2.n">Tagliatelle fatte in casa</p>
-                <p class="menu-row__desc" data-i18n="aut.2.d">Con ragù di cinghiale</p>
-              </div>
-              <span class="menu-row__price">Fr&nbsp;25.00</span>
-            </article>
-            <article class="menu-row">
-              <div>
-                <p class="menu-row__name" data-i18n="aut.3.n">Scaloppine di capriolo</p>
-                <p class="menu-row__desc" data-i18n="aut.3.d">Con risotto allo zafferano</p>
-              </div>
-              <span class="menu-row__price">Fr&nbsp;31.00</span>
-            </article>
-            <article class="menu-row">
-              <div>
-                <p class="menu-row__name" data-i18n="aut.4.n">Spezzatino di cervo</p>
-                <p class="menu-row__desc" data-i18n="aut.4.d">Con spätzli, cavolini di Bruxelles e castagne caramellate</p>
-              </div>
-              <span class="menu-row__price">Fr&nbsp;29.00</span>
-            </article>
-            <p class="menu__sub__group__title menu__special__sep" data-i18n="menu.cat.dessert">Dessert</p>
-            <article class="menu-row">
-              <div>
-                <div class="menu-row__title">
-                  <p class="menu-row__name" data-i18n="aut.5.n">Sorbetto all'uva</p>
-                  <span class="diet" data-i18n="diet.vegan">Vegano</span>
-                </div>
-              </div>
-              <span class="menu-row__price">Fr&nbsp;6.50</span>
-            </article>
-          </section>
-
           <!-- ANTIPASTI -->
-          <section class="menu__cat" role="tabpanel" id="menu-antipasti">
+          <section class="menu__cat is-active" role="tabpanel" id="menu-antipasti">
             <header class="menu__cat__head">
               <h3 data-i18n="menu.cat.antipasti">Antipasti</h3>
             </header>
@@ -5835,6 +5788,36 @@
 
         <div class="eventi__grid is-centered">
 
+          <a class="evento evento--feature evento--poster reveal" href="#prenota" data-until="2027-02-01">
+            <div class="evento__photo">
+              <img src="Immagini/eventi/pizzeria-gennaio-800w.jpg"
+                srcset="Immagini/eventi/pizzeria-gennaio-480w.jpg 480w, Immagini/eventi/pizzeria-gennaio-800w.jpg 800w, Immagini/eventi/pizzeria-gennaio-1206w.jpg 1206w"
+                sizes="(max-width: 640px) 100vw, 420px" width="1206" height="1302"
+                alt="Locandina: a gennaio il Ristorante 23 alla sera sarà solo pizzeria, tutte le pizze a 13 franchi, per cena da martedì a domenica" loading="lazy"
+                decoding="async" data-i18n-alt="eventi.e6.alt" />
+            </div>
+            <div class="evento__body">
+              <h3 class="evento__title" data-i18n-html="eventi.e6.title">A gennaio, la sera<br><em>solo pizzeria.</em></h3>
+              <p class="evento__text" data-i18n="eventi.e6.text">Dal 12 al 31 gennaio la cucina alla carta resta chiusa:
+                la sera solo pizzeria, con tutte le pizze a 13 franchi, da martedì a domenica. A pranzo, come sempre,
+                il menu a Fr 18 con antipasto, piatto principale e caffè.</p>
+              <ul class="evento__facts">
+                <li><span data-i18n="eventi.e6.f1">Tutte le pizze</span><b class="price">Fr 13</b></li>
+                <li><span data-i18n="eventi.e6.f2">Pizzeria, la sera</span><b data-i18n="eventi.e6.f2v">Mar – Dom</b></li>
+                <li><span data-i18n="eventi.e6.f3">Menu a pranzo</span><b class="price">Fr 18</b></li>
+              </ul>
+              <div class="evento__cta">
+                <span data-i18n="eventi.e6.cta">Prenota un tavolo</span>
+                <span class="arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
           <a class="evento evento--feature evento--poster reveal" href="#prenota-chinoise">
             <div class="evento__photo">
               <img src="Immagini/eventi/chinoise-800w.jpg"
@@ -5854,42 +5837,6 @@
               </ul>
               <div class="evento__cta">
                 <span data-i18n="eventi.e5.cta">Prenota la serata Chinoise</span>
-                <span class="arrow" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M5 12h14M13 6l6 6-6 6" />
-                  </svg>
-                </span>
-              </div>
-            </div>
-          </a>
-
-          <a class="evento evento--feature reveal" href="#menu-autunno">
-            <div class="evento__photo evento__art evento__art--autunno">
-              <div class="evento__art-inner">
-                <svg class="evento__art-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M10.6 22C7.8 19.6 4.4 16.4 3.9 11.6 3.6 8.2 4.6 4.8 6.8 2.2" />
-                  <path d="M6.3 18.2C7.7 17.2 8.9 15.6 9.2 13.6M4.2 13.4C5.9 12.6 7.3 11 7.8 8.8M4.4 7.6C5.5 7 6.5 6 7 4.6" />
-                  <path d="M13.4 22C16.2 19.6 19.6 16.4 20.1 11.6 20.4 8.2 19.4 4.8 17.2 2.2" />
-                  <path d="M17.7 18.2C16.3 17.2 15.1 15.6 14.8 13.6M19.8 13.4C18.1 12.6 16.7 11 16.2 8.8M19.6 7.6C18.5 7 17.5 6 17 4.6" />
-                </svg>
-                <span class="evento__art-big">Sapori<br><em>d'autunno</em></span>
-                <span class="evento__art-places"><span data-i18n="eventi.e4.game">Cervo · Cinghiale · Capriolo</span></span>
-              </div>
-              <div class="evento__labels">
-                <span class="evento__tag" data-i18n="eventi.e4.tag">Nuova carta</span>
-                <span class="evento__soon" data-i18n="eventi.e4.limited">Periodo limitato</span>
-              </div>
-            </div>
-            <div class="evento__body">
-              <h3 class="evento__title" data-i18n-html="eventi.e4.title">Sapori d'autunno,<br><em>la nostra selvaggina.</em></h3>
-              <p class="evento__text" data-i18n="eventi.e4.text">Per un periodo limitato, accanto alla carta, la nostra
-                proposta di selvaggina: carpaccio di cervo con fichi e caprino, tagliatelle fatte in casa al ragù di
-                cinghiale, scaloppine di capriolo con risotto allo zafferano e spezzatino di cervo con spätzli e
-                castagne caramellate. Per finire, sorbetto all'uva.</p>
-              <div class="evento__cta">
-                <span data-i18n="eventi.e4.cta">Scopri la carta</span>
                 <span class="arrow" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2"
                     stroke-linecap="round" stroke-linejoin="round">
@@ -6050,12 +5997,14 @@
 
           <div class="info-card reveal">
             <h3 data-i18n="info.hours.title">Orari di apertura</h3>
-            <div class="hours-holiday" data-until="2027-01-12">
-              <strong class="hours-holiday__title" data-i18n="info.hol.title">Orari delle feste</strong>
+            <div class="hours-holiday" data-until="2027-02-01">
+              <strong class="hours-holiday__title" data-i18n="info.hol.title">Feste e gennaio</strong>
               <div class="hours-table">
-                <div class="hours-row"><b data-i18n="info.hol.d1">24 dic – 6 gen</b><span class="closed" data-i18n="info.hol.s1">Chiuso</span></div>
-                <div class="hours-row"><b data-i18n="info.hol.d2">7 – 11 gen</b><span data-i18n="info.hol.s2">Solo servizio bar</span></div>
-                <div class="hours-row"><b data-i18n="info.hol.d3">Dal 12 gen</b><span data-i18n="info.hol.s3">Bar e cucina, orari regolari</span></div>
+                <div class="hours-row" data-until="2027-01-07"><b data-i18n="info.hol.d1">24 dic – 6 gen</b><span class="closed" data-i18n="info.hol.s1">Chiuso</span></div>
+                <div class="hours-row" data-until="2027-01-12"><b data-i18n="info.hol.d2">7 – 11 gen</b><span data-i18n="info.hol.s2">Solo servizio bar</span></div>
+                <div class="hours-row"><b data-i18n="info.hol.d3">Pranzo</b><span data-i18n="info.hol.s3">12–31 gen, mar–sab: menu Fr 18 (antipasto, piatto principale e caffè)</span></div>
+                <div class="hours-row"><b data-i18n="info.hol.d4">Sera</b><span data-i18n="info.hol.s4">12–31 gen, mar–dom: solo pizzeria, tutte le pizze Fr 13</span></div>
+                <div class="hours-row"><b data-i18n="info.hol.d5">Domenica</b><span data-i18n="info.hol.s5">A gennaio aperti solo a cena</span></div>
               </div>
             </div>
             <div class="place">
@@ -6072,12 +6021,12 @@
                   </svg><span data-i18n="info.place.map">Mappa</span></button>
               </div>
               <div class="hours-table">
-                <div class="hours-row"><b data-i18n="info.day.mon">Lunedì</b><span>08:30–14:00 · 16:00–21:00<small class="hours-sub" data-i18n="info.day.monNote">solo caffetteria · cucina chiusa</small></span></div>
-                <div class="hours-row"><b data-i18n="info.day.tue">Martedì</b><span>08:30–14:00 · 16:00–22:30</span></div>
-                <div class="hours-row"><b data-i18n="info.day.wed">Mercoledì</b><span>08:30–14:00 · 16:00–22:30</span></div>
-                <div class="hours-row"><b data-i18n="info.day.thu">Giovedì</b><span>08:30–14:00 · 16:00–22:30</span></div>
-                <div class="hours-row"><b data-i18n="info.day.fri">Venerdì</b><span>08:30–14:00 · 16:00–22:30</span></div>
-                <div class="hours-row"><b data-i18n="info.day.sat">Sabato</b><span>08:30–14:00 · 17:00–22:30</span></div>
+                <div class="hours-row"><b data-i18n="info.day.mon">Lunedì</b><span>09:00–14:00 · 16:00–21:00<small class="hours-sub" data-i18n="info.day.monNote">solo caffetteria · cucina chiusa a pranzo e a cena</small></span></div>
+                <div class="hours-row"><b data-i18n="info.day.tue">Martedì</b><span>09:00–14:00 · 16:00–22:30</span></div>
+                <div class="hours-row"><b data-i18n="info.day.wed">Mercoledì</b><span>09:00–14:00 · 16:00–22:30</span></div>
+                <div class="hours-row"><b data-i18n="info.day.thu">Giovedì</b><span>09:00–14:00 · 16:00–22:30</span></div>
+                <div class="hours-row"><b data-i18n="info.day.fri">Venerdì</b><span>09:00–14:00 · 16:00–22:30</span></div>
+                <div class="hours-row"><b data-i18n="info.day.sat">Sabato</b><span>09:00–14:00 · 17:00–22:30</span></div>
                 <div class="hours-row"><b data-i18n="info.day.sun">Domenica</b><span class="closed"
                     data-i18n="info.closed">Chiuso</span></div>
               </div>
@@ -6110,6 +6059,10 @@
           <div class="reserve__notice" id="reserveHoliday" data-until="2027-01-12" data-i18n-html="reserve.holiday">
             <strong>Chiusi per le feste dal 24 dicembre al 6 gennaio compreso.</strong> Dal 7 gennaio riapriamo
             con il solo servizio bar; la cucina torna dal 12 gennaio: da quel giorno puoi di nuovo prenotare un tavolo.
+          </div>
+          <div class="reserve__notice" id="reserveJanuary" data-until="2027-02-01" data-i18n-html="reserve.january">
+            <strong>Dal 12 al 31 gennaio</strong> a pranzo c'è il menu a Fr 18 (da martedì a sabato); la sera
+            solo pizzeria, con tutte le pizze a Fr 13 (da martedì a domenica: la domenica solo a cena).
           </div>
         </div>
 
@@ -6597,6 +6550,8 @@
       }
       var CHINOISE_FROM = '2026-11-03';
       var HOLIDAY_FROM = '2026-12-24', KITCHEN_BACK = '2027-01-12';
+      // Gennaio (12–31): pranzo menu Fr 18, sera solo pizzeria; domenica aperti a cena, niente Chinoise
+      var JAN_FROM = '2027-01-12', JAN_TO = '2027-01-31';
       function isChinoise() {
         var r = f.querySelector('input[name="tipo"]:checked');
         return !!r && r.value === 'chinoise';
@@ -6606,8 +6561,11 @@
         if (isChinoise() && iso < CHINOISE_FROM) return false;
         // Feste: chiuso 24.12–6.1, poi solo bar fino all'11.1 (cucina dal 12.1)
         if (iso >= HOLIDAY_FROM && iso < KITCHEN_BACK) return false;
+        var jan = iso >= JAN_FROM && iso <= JAN_TO;
+        if (jan && isChinoise()) return false;
         var day = new Date(iso + 'T12:00:00').getDay();
-        if (day === 0 || day === 1) return false; // domenica chiuso, lunedì cucina chiusa
+        if (day === 1) return false;              // lunedì cucina chiusa (pranzo e cena)
+        if (day === 0 && !jan) return false;      // domenica chiuso (a gennaio solo cena)
         return true;
       }
       function syncPlace() {
@@ -6847,13 +6805,15 @@
           'hero.photoTag': 'Foto · Sommerterrasse',
           'hero.strip.allHours': 'Alle Öffnungszeiten',
           'hero.strip.seasonLabel': 'Wintersaison · ab 5. Oktober',
-          'hero.notice.title': 'Über die Feiertage geschlossen',
+          'hero.notice.title': 'Feiertage und Januar',
           'hero.notice.p1': '24. Dezember – 6. Januar',
           'hero.notice.p1sub': 'Restaurant geschlossen (6. Januar inbegriffen)',
-          'hero.notice.p2': 'Ab 7. Januar',
-          'hero.notice.p2sub': 'wieder geöffnet, nur Barbetrieb',
-          'hero.notice.p3': 'Ab 12. Januar',
-          'hero.notice.p3sub': 'auch die Küche ist wieder da',
+          'hero.notice.p2': '7. – 11. Januar',
+          'hero.notice.p2sub': 'nur Barbetrieb',
+          'hero.notice.p3': 'Ab 12. Januar, mittags',
+          'hero.notice.p3sub': 'keine Karte; Mittagsmenü für Fr. 18 mit Vorspeise, Hauptgang und Kaffee',
+          'hero.notice.p4': 'Ab 12. Januar, abends',
+          'hero.notice.p4sub': 'nur Pizzeria, alle Pizzen für Fr. 13 (Dienstag bis Sonntag)',
           'hero.notice.hours': 'Öffnungszeiten',
           'hero.strip.bookLabel': 'Online reservieren',
           'hero.strip.bookText': 'Antwort via WhatsApp',
@@ -6894,16 +6854,6 @@
           'menu.cat.pizze': 'Pizzen',
           'menu.cat.dessert': 'Dessert',
           'menu.cat.gelati': 'Eis',
-          /* sapori d'autunno */
-          'aut.1.n': 'Hirschcarpaccio',
-          'aut.1.d': 'Mit Feigen und mariniertem Ziegenkäse',
-          'aut.2.n': 'Hausgemachte Tagliatelle',
-          'aut.2.d': 'Mit Wildschweinragù',
-          'aut.3.n': 'Rehschnitzel',
-          'aut.3.d': 'Mit Safranrisotto',
-          'aut.4.n': 'Hirschragout',
-          'aut.4.d': 'Mit Spätzli, Rosenkohl und karamellisierten Kastanien',
-          'aut.5.n': 'Traubensorbet',
           /* antipasti */
           'ant.1.n': 'Grüner Salat',
           'ant.2.n': 'Gemischter Salat',
@@ -6985,9 +6935,6 @@
           'piz.22.d': 'Tomaten, Mozzarella, gekochter Schinken',
           'piz.23.n': 'Calzone gefüllt',
           'piz.23.d': 'Tomaten, Mozzarella, gekochter Schinken, Artischocken, Pilze, Ei',
-          'menu.tab.autunno': 'Sapori d\'autunno',
-          'menu.aut.badge': 'Nur für kurze Zeit',
-          'menu.aut.sub': 'Unser Wildangebot',
           'menu.dolce': 'Lust auf ein Dessert? Fragen Sie unser Personal, was wir heute für Sie vorbereitet haben.',
           'menu.note': '<strong>Glutenfrei</strong> +CHF 3 &nbsp;·&nbsp; <strong>Laktosefreier Mozzarella</strong> +CHF 2 &nbsp;·&nbsp; <strong>Veganer Mozzarella</strong> +CHF 2',
           'diet.veg': 'Vegetarisch',
@@ -7041,17 +6988,16 @@
           'eventi.title': 'Was im Ristorante <span class="num">23</span> <em>läuft</em><span class="dot">.</span>',
           'eventi.lead': 'Die neuesten News, Grillabende am Wochenende und reservierbare Räume für besondere Anlässe.',
           'eventi.meta.count': '3 Neuheiten',
+          'eventi.e6.title': 'Im Januar abends<br><em>nur Pizzeria.</em>',
+          'eventi.e6.text': 'Vom 12. bis 31. Januar bleibt die Küche à la carte geschlossen: abends nur Pizzeria, alle Pizzen für 13 Franken, von Dienstag bis Sonntag. Mittags wie immer das Menü für Fr. 18 mit Vorspeise, Hauptgang und Kaffee.',
+          'eventi.e6.f1': 'Alle Pizzen', 'eventi.e6.f2': 'Pizzeria, abends', 'eventi.e6.f2v': 'Di – So', 'eventi.e6.f3': 'Mittagsmenü',
+          'eventi.e6.cta': 'Tisch reservieren',
+          'eventi.e6.alt': 'Plakat: Im Januar ist das Ristorante 23 abends nur Pizzeria, alle Pizzen für 13 Franken, abends von Dienstag bis Sonntag',
           'eventi.e5.title': 'Fondue Chinoise à discrétion,<br><em>ab Dienstag, 3. November.</em>',
           'eventi.e5.text': 'Rind und/oder Hirsch, am Tisch in heisser Brühe gegart, so viel Sie mögen, mit Beilagen und Saucen. An der Morettina.',
           'eventi.e5.f1': 'Pro Person', 'eventi.e5.f3': 'Personen', 'eventi.e5.f3v': 'Ab zwei', 'eventi.e5.f4': 'Reservierung', 'eventi.e5.f4v': 'Erforderlich',
           'eventi.e5.cta': 'Chinoise-Abend reservieren',
           'eventi.e5.alt': 'Plakat: Fondue Chinoise à discrétion, Rind und/oder Hirsch mit Beilagen, 36 Franken pro Person',
-          'eventi.e4.tag': 'Neue Karte',
-          'eventi.e4.limited': 'Nur für kurze Zeit',
-          'eventi.e4.game': 'Hirsch · Wildschwein · Reh',
-          'eventi.e4.title': 'Sapori d\'autunno,<br><em>unser Wildangebot.</em>',
-          'eventi.e4.text': 'Nur für kurze Zeit, zusätzlich zur Karte: Hirschcarpaccio mit Feigen und Ziegenkäse, hausgemachte Tagliatelle mit Wildschweinragù, Rehschnitzel mit Safranrisotto und Hirschragout mit Spätzli und karamellisierten Kastanien. Zum Abschluss Traubensorbet.',
-          'eventi.e4.cta': 'Zur Karte',
           'eventi.e0.art': 'Jetzt<br><em>drinnen</em>',
           'eventi.e0.from': 'Morettina · ab 5. Oktober',
           'eventi.e0.title': 'Ab 5. Oktober<br><em>drinnen.</em>',
@@ -7076,12 +7022,14 @@
           'info.map.tag': 'Wintersaison · ab 5. Oktober',
           'info.map.cta': 'In Google Maps öffnen',
           'info.hours.title': 'Öffnungszeiten',
-          'info.hol.title': 'Öffnungszeiten über die Feiertage',
+          'info.hol.title': 'Feiertage und Januar',
           'info.hol.d1': '24. Dez. – 6. Jan.', 'info.hol.s1': 'Geschlossen',
           'info.hol.d2': '7. – 11. Jan.', 'info.hol.s2': 'Nur Barbetrieb',
-          'info.hol.d3': 'Ab 12. Jan.', 'info.hol.s3': 'Bar und Küche, reguläre Zeiten',
+          'info.hol.d3': 'Mittags', 'info.hol.s3': '12.–31. Jan., Di–Sa: Menü Fr. 18 (Vorspeise, Hauptgang und Kaffee)',
+          'info.hol.d4': 'Abends', 'info.hol.s4': '12.–31. Jan., Di–So: nur Pizzeria, alle Pizzen Fr. 13',
+          'info.hol.d5': 'Sonntag', 'info.hol.s5': 'Im Januar nur abends geöffnet',
           'info.day.mon': 'Montag',
-          'info.day.monNote': 'nur Cafeteria · Küche geschlossen',
+          'info.day.monNote': 'nur Cafeteria · Küche mittags und abends geschlossen',
           'info.day.tue': 'Dienstag',
           'info.day.wed': 'Mittwoch',
           'info.day.thu': 'Donnerstag',
@@ -7096,6 +7044,7 @@
           'reserve.eyebrow': 'Reservierungen',
           'reserve.title': 'Ein Tisch im <em>Ristorante 23</em>.',
           'reserve.lead': 'Füllen Sie das Formular aus und wir melden uns zur Bestätigung. Oder rufen Sie uns einfach an.',
+          'reserve.january': '<strong>Vom 12. bis 31. Januar</strong> gibt es mittags das Menü für Fr. 18 (Dienstag bis Samstag); abends nur Pizzeria, alle Pizzen für Fr. 13 (Dienstag bis Sonntag: am Sonntag nur abends).',
           'reserve.holiday': '<strong>Über die Feiertage vom 24. Dezember bis und mit 6. Januar geschlossen.</strong> Ab 7. Januar sind wir wieder da, nur mit Barbetrieb; die Küche ist ab 12. Januar zurück: ab dann können Sie wieder einen Tisch reservieren.',
           'reserve.notice': '<strong>Jetzt sind wir drinnen an der Morettina</strong> (Via alla Morettina 10): Mittag- und Abendessen von Dienstag bis Samstag. Die Saison draussen im Tennis Club ist zu Ende.',
           'form.name': 'Vor- und Nachname',
@@ -7163,13 +7112,15 @@
           'hero.photoTag': 'Photo · Summer terrace',
           'hero.strip.allHours': 'All opening hours',
           'hero.strip.seasonLabel': 'Winter season · from 5 October',
-          'hero.notice.title': 'Closed for the holidays',
+          'hero.notice.title': 'Holidays and January',
           'hero.notice.p1': '24 December – 6 January',
           'hero.notice.p1sub': 'restaurant closed (6 January included)',
-          'hero.notice.p2': 'From 7 January',
-          'hero.notice.p2sub': 'we reopen with bar service only',
-          'hero.notice.p3': 'From 12 January',
-          'hero.notice.p3sub': 'the kitchen is back too',
+          'hero.notice.p2': '7 – 11 January',
+          'hero.notice.p2sub': 'bar service only',
+          'hero.notice.p3': 'From 12 January, lunch',
+          'hero.notice.p3sub': 'no à la carte; CHF 18 lunch menu with starter, main course and coffee',
+          'hero.notice.p4': 'From 12 January, evenings',
+          'hero.notice.p4sub': 'pizzeria only, all pizzas CHF 13 (Tuesday to Sunday)',
           'hero.notice.hours': 'Opening hours',
           'hero.strip.bookLabel': 'Book online',
           'hero.strip.bookText': 'Reply via WhatsApp',
@@ -7210,16 +7161,6 @@
           'menu.cat.pizze': 'Pizzas',
           'menu.cat.dessert': 'Dessert',
           'menu.cat.gelati': 'Ice cream',
-          /* sapori d'autunno */
-          'aut.1.n': 'Venison carpaccio',
-          'aut.1.d': 'With figs and marinated goat\'s cheese',
-          'aut.2.n': 'Homemade tagliatelle',
-          'aut.2.d': 'With wild boar ragù',
-          'aut.3.n': 'Roe deer escalopes',
-          'aut.3.d': 'With saffron risotto',
-          'aut.4.n': 'Venison stew',
-          'aut.4.d': 'With spätzli, Brussels sprouts and caramelised chestnuts',
-          'aut.5.n': 'Grape sorbet',
           /* antipasti */
           'ant.1.n': 'Green salad',
           'ant.2.n': 'Mixed salad',
@@ -7302,9 +7243,6 @@
           'piz.22.d': 'Tomato, mozzarella, cooked ham',
           'piz.23.n': 'Filled calzone',
           'piz.23.d': 'Tomato, mozzarella, cooked ham, artichokes, mushrooms, egg',
-          'menu.tab.autunno': 'Sapori d\'autunno',
-          'menu.aut.badge': 'For a limited time',
-          'menu.aut.sub': 'Our game specialities',
           'menu.dolce': 'Something sweet to finish? Ask our staff what we have prepared for you today.',
           'menu.note': '<strong>Gluten-free</strong> +CHF 3 &nbsp;·&nbsp; <strong>Lactose-free mozzarella</strong> +CHF 2 &nbsp;·&nbsp; <strong>Vegan mozzarella</strong> +CHF 2',
           'diet.veg': 'Vegetarian',
@@ -7358,17 +7296,16 @@
           'eventi.title': 'What\'s <em>on</em> at Ristorante <span class="num">23</span><span class="dot">.</span>',
           'eventi.lead': 'The latest news, weekend grill nights and bookable spaces for special occasions.',
           'eventi.meta.count': '3 new',
+          'eventi.e6.title': 'In January, evenings<br><em>pizzeria only.</em>',
+          'eventi.e6.text': 'From 12 to 31 January the à la carte kitchen is closed: in the evening pizzeria only, with all pizzas at 13 francs, Tuesday to Sunday. At lunch, as always, the CHF 18 menu with starter, main course and coffee.',
+          'eventi.e6.f1': 'All pizzas', 'eventi.e6.f2': 'Pizzeria, evenings', 'eventi.e6.f2v': 'Tue – Sun', 'eventi.e6.f3': 'Lunch menu',
+          'eventi.e6.cta': 'Book a table',
+          'eventi.e6.alt': 'Poster: in January Ristorante 23 is pizzeria only in the evening, all pizzas 13 francs, dinner Tuesday to Sunday',
           'eventi.e5.title': 'All-you-can-eat fondue chinoise,<br><em>from Tuesday 3 November.</em>',
           'eventi.e5.text': 'Beef and/or venison, cooked at the table in hot broth, as much as you like, with side dishes and sauces. At the Morettina.',
           'eventi.e5.f1': 'Per person', 'eventi.e5.f3': 'Guests', 'eventi.e5.f3v': 'Minimum two', 'eventi.e5.f4': 'Booking', 'eventi.e5.f4v': 'Required',
           'eventi.e5.cta': 'Book the Chinoise evening',
           'eventi.e5.alt': 'Poster: all-you-can-eat fondue chinoise, beef and/or venison with side dishes, 36 francs per person',
-          'eventi.e4.tag': 'New menu',
-          'eventi.e4.limited': 'Limited time',
-          'eventi.e4.game': 'Venison · Wild boar · Roe deer',
-          'eventi.e4.title': 'Sapori d\'autunno,<br><em>our game specialities.</em>',
-          'eventi.e4.text': 'For a limited time, alongside our regular menu: venison carpaccio with figs and goat\'s cheese, homemade tagliatelle with wild boar ragù, roe deer escalopes with saffron risotto and venison stew with spätzli and caramelised chestnuts. To finish, grape sorbet.',
-          'eventi.e4.cta': 'See the menu',
           'eventi.e0.art': 'Now<br><em>indoors</em>',
           'eventi.e0.from': 'Morettina · from 5 October',
           'eventi.e0.title': 'From 5 October<br><em>indoors.</em>',
@@ -7393,12 +7330,14 @@
           'info.map.tag': 'Winter season · from 5 October',
           'info.map.cta': 'Open in Google Maps',
           'info.hours.title': 'Opening hours',
-          'info.hol.title': 'Holiday opening hours',
+          'info.hol.title': 'Holidays and January',
           'info.hol.d1': '24 Dec – 6 Jan', 'info.hol.s1': 'Closed',
           'info.hol.d2': '7 – 11 Jan', 'info.hol.s2': 'Bar service only',
-          'info.hol.d3': 'From 12 Jan', 'info.hol.s3': 'Bar and kitchen, regular hours',
+          'info.hol.d3': 'Lunch', 'info.hol.s3': '12–31 Jan, Tue–Sat: CHF 18 menu (starter, main course and coffee)',
+          'info.hol.d4': 'Evenings', 'info.hol.s4': '12–31 Jan, Tue–Sun: pizzeria only, all pizzas CHF 13',
+          'info.hol.d5': 'Sunday', 'info.hol.s5': 'In January, open for dinner only',
           'info.day.mon': 'Monday',
-          'info.day.monNote': 'café only · kitchen closed',
+          'info.day.monNote': 'café only · kitchen closed for lunch and dinner',
           'info.day.tue': 'Tuesday',
           'info.day.wed': 'Wednesday',
           'info.day.thu': 'Thursday',
@@ -7413,6 +7352,7 @@
           'reserve.eyebrow': 'Reservations',
           'reserve.title': 'A table at <em>Ristorante 23</em>.',
           'reserve.lead': 'Fill in the form and we\'ll get back to you to confirm. Or just give us a call.',
+          'reserve.january': '<strong>From 12 to 31 January</strong> there is a CHF 18 lunch menu (Tuesday to Saturday); in the evening pizzeria only, all pizzas CHF 13 (Tuesday to Sunday: Sundays dinner only).',
           'reserve.holiday': '<strong>Closed for the holidays from 24 December to 6 January inclusive.</strong> From 7 January we reopen with bar service only; the kitchen is back from 12 January, when table bookings open again.',
           'reserve.notice': '<strong>We\'re now indoors at the Morettina</strong> (Via alla Morettina 10): lunch and dinner Tuesday to Saturday. The outdoor season at the Tennis Club has come to an end.',
           'form.name': 'First and last name',
@@ -7681,12 +7621,12 @@
         // minuti dalla mezzanotte; 0 = domenica
         var HOURS = {
           0: [],
-          1: [[510, 840], [960, 1260]],
-          2: [[510, 840], [960, 1350]],
-          3: [[510, 840], [960, 1350]],
-          4: [[510, 840], [960, 1350]],
-          5: [[510, 840], [960, 1350]],
-          6: [[510, 840], [1020, 1350]]
+          1: [[540, 840], [960, 1260]],
+          2: [[540, 840], [960, 1350]],
+          3: [[540, 840], [960, 1350]],
+          4: [[540, 840], [960, 1350]],
+          5: [[540, 840], [960, 1350]],
+          6: [[540, 840], [1020, 1350]]
         };
         var TXT = {
           it: { holiday: 'Chiuso per le feste', holidayBack: 'Riapre il 7 gennaio', bar: 'solo bar',
@@ -7713,10 +7653,17 @@
           var ymd = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date());
           return { day: wd, min: (+parts.hour) * 60 + (+parts.minute), ymd: ymd };
         }
+        // Gennaio 2027 (12–31): la domenica aperti solo a cena
+        function isJan(ymd) { return ymd >= '2027-01-12' && ymd <= '2027-01-31'; }
+        function hoursOn(ymd, day) { return (day === 0 && isJan(ymd)) ? [[1020, 1350]] : HOURS[day]; }
+        function addDays(ymd, k) {
+          var d = new Date(ymd + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + k);
+          return d.toISOString().slice(0, 10);
+        }
         function render() {
           var lang = window.__t23Lang || 'it';
           var t = TXT[lang] || TXT.it, days = DAYS[lang] || DAYS.it;
-          var n = nowInLocarno(), slots = HOURS[n.day];
+          var n = nowInLocarno(), slots = hoursOn(n.ymd, n.day);
           dot.classList.remove('is-closed', 'is-later');
           // Feste: chiuso dal 24.12 al 6.1 compreso
           if (n.ymd >= '2026-12-24' && n.ymd <= '2027-01-06') {
@@ -7748,9 +7695,9 @@
           } else {
             // chiuso per oggi: cerca il prossimo giorno di apertura
             var d = n.day, add = 0;
-            do { d = (d + 1) % 7; add++; } while (!HOURS[d].length);
+            do { d = (d + 1) % 7; add++; } while (!hoursOn(addDays(n.ymd, add), d).length);
             label.textContent = slots.length ? t.closedNow : t.closedToday;
-            var at = fmt(HOURS[d][0][0]);
+            var at = fmt(hoursOn(addDays(n.ymd, add), d)[0][0]);
             times.textContent = add === 1 ? t.tomorrow.replace('{t}', at) : t.day.replace('{d}', days[d]).replace('{t}', at);
             dot.classList.add('is-closed');
           }
