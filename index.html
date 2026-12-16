@@ -6236,7 +6236,7 @@
               <span data-i18n="form.time">Ora</span>
               <select name="ora" required>
                 <option value="" disabled selected>—</option>
-                <optgroup label="Pranzo" data-i18n-label="form.lunch">
+                <optgroup label="Pranzo" data-i18n-label="form.lunch" id="rfLunch">
                   <option>11:00</option>
                   <option>11:15</option>
                   <option>11:30</option>
@@ -6711,10 +6711,21 @@
         if (!iso) return '';
         return new Date(iso + 'T12:00:00').toLocaleDateString(locale(), { weekday: 'long', day: 'numeric', month: 'long' });
       }
+      // Gennaio: niente pranzo il sabato (menu solo mar–ven) e la domenica (solo cena)
+      function syncLunch(iso) {
+        var lunch = document.getElementById('rfLunch'), sel = f.querySelector('select[name="ora"]');
+        if (!lunch || !sel) return;
+        var day = iso ? new Date(iso + 'T12:00:00').getDay() : -1;
+        var off = !!iso && iso >= JAN_FROM && iso <= JAN_TO && (day === 6 || day === 0);
+        lunch.disabled = off;
+        lunch.hidden = off;
+        if (off && sel.selectedOptions[0] && sel.selectedOptions[0].parentNode === lunch) sel.value = '';
+      }
       function setDate(iso) {
         dateInput.value = iso;
         dateField.value = labelOf(iso);
         dateField.setCustomValidity('');
+        syncLunch(iso);
       }
       var view = null; // { y, m }
       function renderCal() {
